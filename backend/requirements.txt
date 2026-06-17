@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+python-multipart
+pydub
+openai-whisper
+transformers
+torch
+sentencepiece
+langchain
+langchain-openai
+langchain-community
+tiktoken
+deep-translator
