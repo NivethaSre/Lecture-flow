@@ -35,9 +35,9 @@ Most lecture content in Tier-2 and Tier-3 Indian colleges is delivered in region
 | Frontend | React + Tailwind CSS (Vite) | Fast, component-based UI with utility-first styling |
 | Backend | FastAPI (Python) | Lightweight async API, easy file upload handling |
 | Speech-to-Text | OpenAI Whisper | Best open-source multilingual STT, supports Indian languages |
-| Translation | IndicTrans2 (AI4Bharat) / Helsinki-NLP fallback | Built specifically for Indian languages; lightweight fallback for CPU-only systems |
+| Translation | Helsinki-NLP fallback | Built specifically for Indian languages; lightweight fallback for CPU-only systems |
 | Audio Processing | pydub + ffmpeg | Splits long audio into 30s chunks to avoid memory overload |
-| Summarisation | LangChain + GPT-4o-mini / Claude Sonnet 4.6 | Handles long transcripts via map-reduce summarisation, returns structured JSON |
+| Summarisation | LangChain + GPT-4o-mini | Handles long transcripts via map-reduce summarisation, returns structured JSON |
 | Deployment | Docker + HuggingFace Spaces | Free hosting, single-container deployment for both frontend and backend |
 
 ---
